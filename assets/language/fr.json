@@ -1,0 +1,20 @@
+{
+  "on_boarding_1_title": "Gagnez des Eco-Coins",
+  "on_boarding_2_title": "Apprendre",
+  "on_boarding_3_title":  "Environnement propre",
+  "on_boarding_1_description": "Gagnez des points que vous pourrez échanger contre de nombreuses récompenses utiles au quotidien",
+  "on_boarding_2_description": "Suivez des contenus et testez vos connaissances sur l'environnement",
+  "on_boarding_3_description": "Pret pour l'aventure ? ",
+  "my_annonce": "Ramassage à domicile",
+  "skip": "Passer",
+  "validate": "Valider",
+  "send": "Envoyer",
+  "next": "Suivant",
+  "get_started": "Commencer",
+  "point_collecte": "Point de collecte",
+  "connection_to_api_server_failed": "Impossible de se connecter au serveur",
+  "enter_email": "Entrer votre email",
+  "enter_password": "Entrer votre mots de passe",
+  "password_should_be": "Entrer un mots de passe superieur a 6 caractères"
+
+}
